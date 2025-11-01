@@ -339,7 +339,7 @@
               <MiscControls>--no-multibyte-chars</MiscControls>
               <Define>USE_STDPERIPH_DRIVER</Define>
               <Undefine></Undefine>
-              <IncludePath>.\Start;.\User;.\Libraries;.\System;.\Hardware\OLED;.\Hardware\Key;.\Hardware\LED;.\App\Menu;.\App\Serial_buffer_zone;.\App\Command</IncludePath>
+              <IncludePath>.\Start;.\User;.\Libraries;.\System;.\Hardware\OLED;.\Hardware\Key;.\Hardware\LED;.\App\Menu;.\App\Serial_buffer_zone;.\App\Command;.\Hardware\ADC;.\App\Filter</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -753,6 +753,16 @@
               <FileType>5</FileType>
               <FilePath>.\Hardware\OLED\OLED_Data.h</FilePath>
             </File>
+            <File>
+              <FileName>ADC.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\Hardware\ADC\ADC.c</FilePath>
+            </File>
+            <File>
+              <FileName>ADC.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\Hardware\ADC\ADC.h</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>
@@ -787,6 +797,16 @@
               <FileName>Command.h</FileName>
               <FileType>5</FileType>
               <FilePath>.\App\Command\Command.h</FilePath>
+            </File>
+            <File>
+              <FileName>Filter.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\App\Filter\Filter.c</FilePath>
+            </File>
+            <File>
+              <FileName>Filter.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\App\Filter\Filter.h</FilePath>
             </File>
           </Files>
         </Group>
