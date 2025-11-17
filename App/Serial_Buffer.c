@@ -1,6 +1,5 @@
 #include "stm32f10x.h"                  // Device header
 #include "Serial_Buffer.h"
-#include "Serial.h"
 
 /*<--此缓冲区使用环形队伍设计-->*/
 

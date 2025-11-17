@@ -339,7 +339,7 @@
               <MiscControls>--no-multibyte-chars</MiscControls>
               <Define>USE_STDPERIPH_DRIVER</Define>
               <Undefine></Undefine>
-              <IncludePath>.\Start;.\User;.\Libraries;.\System;.\Hardware\OLED;.\Hardware\Key;.\Hardware\LED;.\App\Menu;.\App\Serial_buffer_zone;.\App\Command;.\Hardware\ADC;.\App\Filter</IncludePath>
+              <IncludePath>.\Start;.\User;.\Libraries;.\System;.\Hardware;.\App</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -716,52 +716,17 @@
             <File>
               <FileName>Key.c</FileName>
               <FileType>1</FileType>
-              <FilePath>.\Hardware\Key\Key.c</FilePath>
-            </File>
-            <File>
-              <FileName>Key.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>.\Hardware\Key\Key.h</FilePath>
+              <FilePath>.\Hardware\Key.c</FilePath>
             </File>
             <File>
               <FileName>OLED.c</FileName>
               <FileType>1</FileType>
-              <FilePath>.\Hardware\OLED\OLED.c</FilePath>
-            </File>
-            <File>
-              <FileName>OLED.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>.\Hardware\OLED\OLED.h</FilePath>
-            </File>
-            <File>
-              <FileName>LED.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>.\Hardware\LED\LED.c</FilePath>
-            </File>
-            <File>
-              <FileName>LED.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>.\Hardware\LED\LED.h</FilePath>
+              <FilePath>.\Hardware\OLED.c</FilePath>
             </File>
             <File>
               <FileName>OLED_Data.c</FileName>
               <FileType>1</FileType>
-              <FilePath>.\Hardware\OLED\OLED_Data.c</FilePath>
-            </File>
-            <File>
-              <FileName>OLED_Data.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>.\Hardware\OLED\OLED_Data.h</FilePath>
-            </File>
-            <File>
-              <FileName>ADC.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>.\Hardware\ADC\ADC.c</FilePath>
-            </File>
-            <File>
-              <FileName>ADC.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>.\Hardware\ADC\ADC.h</FilePath>
+              <FilePath>.\Hardware\OLED_Data.c</FilePath>
             </File>
           </Files>
         </Group>
@@ -769,44 +734,14 @@
           <GroupName>App</GroupName>
           <Files>
             <File>
-              <FileName>Menu.c</FileName>
+              <FileName>Command.c</FileName>
               <FileType>1</FileType>
-              <FilePath>.\App\Menu\Menu.c</FilePath>
-            </File>
-            <File>
-              <FileName>Menu.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>.\App\Menu\Menu.h</FilePath>
+              <FilePath>.\App\Command.c</FilePath>
             </File>
             <File>
               <FileName>Serial_Buffer.c</FileName>
               <FileType>1</FileType>
-              <FilePath>.\App\Serial_buffer_zone\Serial_Buffer.c</FilePath>
-            </File>
-            <File>
-              <FileName>Serial_Buffer.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>.\App\Serial_buffer_zone\Serial_Buffer.h</FilePath>
-            </File>
-            <File>
-              <FileName>Command.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>.\App\Command\Command.c</FilePath>
-            </File>
-            <File>
-              <FileName>Command.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>.\App\Command\Command.h</FilePath>
-            </File>
-            <File>
-              <FileName>Filter.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>.\App\Filter\Filter.c</FilePath>
-            </File>
-            <File>
-              <FileName>Filter.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>.\App\Filter\Filter.h</FilePath>
+              <FilePath>.\App\Serial_Buffer.c</FilePath>
             </File>
           </Files>
         </Group>
